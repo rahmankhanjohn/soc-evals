@@ -50,4 +50,4 @@ Outputs a verdict: BUY, CONDITIONAL, or REJECT.
 ## Related
 
 - Article 21: "SOCaaS: Three Use Cases That Justify It, Two That Never Will"
-- XERJ Corpus Hub: not yet selected
+- XERJ Corpus Hub: corpus live on the hub, whole repository at a pinned commit, agreed 2026-10-30
