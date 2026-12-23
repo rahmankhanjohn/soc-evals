@@ -161,7 +161,6 @@ def report_line(results, answers):
                  % (answers.get('coverage'), answers.get('sla'), answers.get('data'),
                     answers.get('authority'), answers.get('tuning'), answers.get('cadence')))
     parts.append('Checked %s.' % time.strftime('%Y-%m-%d'))
-    parts.append('Tool: https://github.com/rahmankhanjohn/soc-evals')
     return ' '.join(parts)
 
 
